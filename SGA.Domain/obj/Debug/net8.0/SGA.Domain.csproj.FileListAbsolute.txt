@@ -31,3 +31,15 @@ C:\Users\Leydi\Downloads\SIGEBII\SGA.Domain\obj\Debug\net8.0\SGA.Domain.dll
 C:\Users\Leydi\Downloads\SIGEBII\SGA.Domain\obj\Debug\net8.0\refint\SGA.Domain.dll
 C:\Users\Leydi\Downloads\SIGEBII\SGA.Domain\obj\Debug\net8.0\SGA.Domain.pdb
 C:\Users\Leydi\Downloads\SIGEBII\SGA.Domain\obj\Debug\net8.0\ref\SGA.Domain.dll
+C:\Users\minne\source\repos\SIGEBI-Sistema-de-Biblioteca\SGA.Domain\bin\Debug\net8.0\SGA.Domain.deps.json
+C:\Users\minne\source\repos\SIGEBI-Sistema-de-Biblioteca\SGA.Domain\bin\Debug\net8.0\SGA.Domain.dll
+C:\Users\minne\source\repos\SIGEBI-Sistema-de-Biblioteca\SGA.Domain\bin\Debug\net8.0\SGA.Domain.pdb
+C:\Users\minne\source\repos\SIGEBI-Sistema-de-Biblioteca\SGA.Domain\obj\Debug\net8.0\SGA.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\minne\source\repos\SIGEBI-Sistema-de-Biblioteca\SGA.Domain\obj\Debug\net8.0\SGA.Domain.AssemblyInfoInputs.cache
+C:\Users\minne\source\repos\SIGEBI-Sistema-de-Biblioteca\SGA.Domain\obj\Debug\net8.0\SGA.Domain.AssemblyInfo.cs
+C:\Users\minne\source\repos\SIGEBI-Sistema-de-Biblioteca\SGA.Domain\obj\Debug\net8.0\SGA.Domain.csproj.CoreCompileInputs.cache
+C:\Users\minne\source\repos\SIGEBI-Sistema-de-Biblioteca\SGA.Domain\obj\Debug\net8.0\SGA.Domain.sourcelink.json
+C:\Users\minne\source\repos\SIGEBI-Sistema-de-Biblioteca\SGA.Domain\obj\Debug\net8.0\SGA.Domain.dll
+C:\Users\minne\source\repos\SIGEBI-Sistema-de-Biblioteca\SGA.Domain\obj\Debug\net8.0\refint\SGA.Domain.dll
+C:\Users\minne\source\repos\SIGEBI-Sistema-de-Biblioteca\SGA.Domain\obj\Debug\net8.0\SGA.Domain.pdb
+C:\Users\minne\source\repos\SIGEBI-Sistema-de-Biblioteca\SGA.Domain\obj\Debug\net8.0\ref\SGA.Domain.dll
