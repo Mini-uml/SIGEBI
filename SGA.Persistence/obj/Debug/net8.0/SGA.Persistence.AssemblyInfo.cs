@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SGA.Persistence")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e8519997d762dd59d89efdb2d9458ca95163431c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+86107ffc47154cd8522bc972b80c59a8941309e4")]
 [assembly: System.Reflection.AssemblyProductAttribute("SGA.Persistence")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SGA.Persistence")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
